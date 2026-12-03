@@ -1,0 +1,109 @@
+.dish-container {
+  font-family: 'Roboto';
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  border: 2px solid #d7d7d7;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.dish-details {
+  width: 50%;
+  height: 100%;
+  padding-right: 18px;
+}
+
+.dish-name {
+  font-size: 24px;
+  margin: 0;
+}
+
+.dish-price {
+  font-size: 20px;
+  font-weight: 500;
+  color: #4f4f4f;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.dish-description {
+  font-size: 14px;
+  color: #c1b7b7;
+}
+
+.dish-availability-container {
+  width: 110px;
+}
+
+.dish-availability-btns-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #338218;
+  border-radius: 25px;
+  padding: 3px 8px;
+}
+
+.dish-availability-btn {
+  font-size: 25px;
+  border: none;
+  background-color: transparent;
+  color: #ffffff;
+  padding: 0;
+  cursor: pointer;
+}
+
+.add-cat {
+  font-size: 15px;
+  color: #7959ea;
+  margin-top: 10px;
+}
+
+.dish-count {
+  color: #ffffff;
+  margin: 0;
+}
+
+.not-available-text {
+  font-size: 14px;
+  color: rgb(227, 121, 7);
+}
+
+.dish-calories-container {
+  align-self: center;
+}
+
+.dish-calories {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffa705;
+}
+
+.dish-image-container {
+  display: flex;
+  align-items: flex-start;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dish-image {
+  width: 150px;
+  height: 150px;
+}
+
+@media screen and (max-width: 426px) {
+  .dish-name {
+    font-size: 20px;
+  }
+
+  .dish-price {
+    font-size: 18px;
+  }
+
+  .dish-description {
+    font-size: 16px;
+  }
+}

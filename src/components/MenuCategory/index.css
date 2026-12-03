@@ -1,0 +1,17 @@
+.category-btn {
+  width: 100%;
+  border: none;
+  background-color: transparent;
+}
+
+.active-category {
+  font-weight: 500;
+  color: #d78b80;
+  border-bottom: 2px solid rgb(244, 51, 51);
+}
+
+.category-name {
+  font-family: 'Roboto';
+  font-size: 15px;
+  margin-top: 8px;
+}
