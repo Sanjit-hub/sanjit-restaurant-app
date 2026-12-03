@@ -1,0 +1,8 @@
+[build]
+  command = "bun run build"
+  publish = "build"
+
+[build.environment]
+  # react-scripts 4 (webpack 4) uses the MD4 hash, which OpenSSL 3 in Node 17+
+  # disables by default. Re-enable the legacy provider so the build can run.
+  NODE_OPTIONS = "--openssl-legacy-provider"
