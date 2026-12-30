@@ -4,26 +4,21 @@ import './index.css'
 
 const TableMenuList = ({
   tableMenuList,
-  activeCategoryId,
-  changeActiveCategoryId,
-}) => {
-  const activeTab = id => {
-    changeActiveCategoryId(id)
-  }
-  return (
-    <ul className="table-menu-list">
-      {tableMenuList.map(eachCategory => (
-        <li key={eachCategory.menu_category_id} className="category-item">
-          <MenuCategory
-            categoryName={eachCategory.menu_category}
-            menuCategoryId={eachCategory.menu_category_id}
-            activeTab={activeTab}
-            activeCategoryId={activeCategoryId}
-          />
-        </li>
-      ))}
-    </ul>
-  )
-}
+  activeMenuCategoryId,
+  onChangeCategory,
+}) => (
+  <ul className="menu-list">
+    {tableMenuList.map(eachCategory => (
+      <li key={eachCategory.menuCategoryId} className="category-item">
+        <MenuCategory
+          menuCategory={eachCategory.menuCategory}
+          menuCategoryId={eachCategory.menuCategoryId}
+          isActive={eachCategory.menuCategoryId === activeMenuCategoryId}
+          onChangeCategory={onChangeCategory}
+        />
+      </li>
+    ))}
+  </ul>
+)
 
 export default TableMenuList
