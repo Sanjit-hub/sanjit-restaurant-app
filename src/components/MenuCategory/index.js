@@ -1,24 +1,22 @@
 import './index.css'
 
 const MenuCategory = ({
-  categoryName,
+  menuCategory,
   menuCategoryId,
-  activeTab,
-  activeCategoryId,
+  isActive,
+  onChangeCategory,
 }) => {
-  const onClickActiveTab = () => {
-    activeTab(menuCategoryId)
+  const onClickCategory = () => {
+    onChangeCategory(menuCategoryId)
   }
-
-  const className = activeCategoryId === menuCategoryId ? 'active-category' : ''
 
   return (
     <button
       type="button"
-      className={`${className} category-btn`}
-      onClick={onClickActiveTab}
+      className={`category-btn ${isActive ? 'active-category' : ''}`}
+      onClick={onClickCategory}
     >
-      <p className="category-name">{categoryName}</p>
+      {menuCategory}
     </button>
   )
 }

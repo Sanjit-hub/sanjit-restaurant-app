@@ -62,7 +62,7 @@
   margin-top: 10px;
 }
 
-.dish-count {
+.dish-quantity {
   color: #ffffff;
   margin: 0;
 }
@@ -70,6 +70,20 @@
 .not-available-text {
   font-size: 14px;
   color: rgb(227, 121, 7);
+}
+
+.add-to-cart-btn {
+  width: 100px;
+  background-color: #338218;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  border-radius: 20px;
+  padding: 7px 12px;
+  margin-top: 10px;
+  cursor: pointer;
 }
 
 .dish-calories-container {
@@ -92,18 +106,4 @@
 .dish-image {
   width: 150px;
   height: 150px;
-}
-
-@media screen and (max-width: 426px) {
-  .dish-name {
-    font-size: 20px;
-  }
-
-  .dish-price {
-    font-size: 18px;
-  }
-
-  .dish-description {
-    font-size: 16px;
-  }
 }
